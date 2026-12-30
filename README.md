@@ -40,6 +40,6 @@
 
 ### Activity
 
-<p align="center"><a href="https://github.com/ayushchinmay#js-contribution-activity-description"><picture><source media="(max-width: 500px), (min-width: 768px) and (max-width: 780px)" srcset="assets/contribution-grid-sm.svg"><source media="(max-width: 690px), (min-width: 768px) and (max-width: 1050px)" srcset="assets/contribution-grid-md.svg"><img src="assets/contribution-grid.svg" alt="356 contributions last year · as of 30 Dec 2026" width="100%"></picture></a></p>
+<p align="center"><a href="https://github.com/ayushchinmay#js-contribution-activity-description"><picture><source media="(max-width: 500px), (min-width: 768px) and (max-width: 780px)" srcset="assets/contribution-grid-sm.svg"><source media="(max-width: 690px), (min-width: 768px) and (max-width: 1050px)" srcset="assets/contribution-grid-md.svg"><img src="assets/contribution-grid.svg" alt="357 contributions last year · as of 30 Dec 2026" width="100%"></picture></a></p>
 
 <p align="center"><a href="https://github.com/ayushchinmay#js-contribution-activity-description">Full GitHub calendar</a> · <a href="https://github.com/ayushchinmay?tab=repositories&amp;sort=updated">All repositories</a></p>
