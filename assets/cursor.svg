@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="120" viewBox="0 0 480 120">
+<defs><clipPath id="c"><rect width="480" height="120" rx="9"/></clipPath>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1.15" fill="#163754" opacity=".15"/></pattern></defs>
+<g clip-path="url(#c)"><rect width="480" height="120" fill="#d3e8fc"/><path d="M0 0H480V120H0Z" fill="url(#dots)"/>
+<g stroke="#15334e" stroke-width="2.8" stroke-linejoin="round">
+<rect x="102" y="29" width="282" height="68" rx="12" fill="#8aaedf"/>
+<rect x="96" y="23" width="282" height="68" rx="12" fill="#fffcf4"/>
+<circle cx="128" cy="55" r="10" fill="none"/><path d="M135 63l9 9"/>
+<path d="M326 55l4 6 8 -9" fill="none"/>
+<path d="M301 58l32 17 -13 4 -5 16Z" fill="#57d4bd" stroke-width="3.4"/>
+</g>
+<g stroke="#306797" stroke-linecap="round" stroke-width="3" fill="none"><path d="M277 61q-17 7 -24 27M276 72q-10 9 -10 20M420 37l-14 8m15 16h-13m-11 -39l-5 11M53 74l16 -6m-11 -15h14"/></g>
+<text x="159" y="64" font-family="Arial,sans-serif" font-weight="bold" font-size="20" fill="#15334e">Freeze Panes</text></g>
+</svg>

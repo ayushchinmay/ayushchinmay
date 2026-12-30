@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="101" height="34" viewBox="0 0 101 34">
+<title>Try Live</title>
+<rect width="101" height="34" rx="7" fill="#116861"/>
+<path d="M76 22l10 -10m-9 0h9v9" stroke="white" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="14" y="22" fill="white" font-size="14.5" font-family="Arial,Helvetica,sans-serif" font-weight="bold">Try Live</text>
+</svg>

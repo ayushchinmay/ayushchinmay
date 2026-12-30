@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="120" viewBox="0 0 480 120">
+<defs><clipPath id="c"><rect width="480" height="120" rx="9"/></clipPath>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1.15" fill="#163754" opacity=".15"/></pattern></defs>
+<g clip-path="url(#c)"><rect width="480" height="120" fill="#cce9d8"/><path d="M0 0H480V120H0Z" fill="url(#dots)"/>
+<g transform="rotate(-6 240 65)">
+<rect x="118" y="3" width="217" height="152" rx="5" fill="#fffaf0" stroke="#174947" stroke-width="2.5"/>
+<path fill="#f8c468" d="M139 45h125v15H139Z"/>
+<path stroke="#578885" stroke-width="5.5" stroke-linecap="round" d="M144 32h86m-86 20h104m-104 20h148m-148 20h80m13 0h71m-164 18h120"/>
+<path stroke="#103f3d" stroke-width="6" stroke-linecap="round" d="M144 32h73m-73 20h104"/>
+</g>
+<path stroke="#113e43" stroke-width="17" stroke-linecap="round" d="M309 72l43 33"/>
+<circle cx="288" cy="51" r="41" fill="#164c4b" stroke="#133940" stroke-width="3"/>
+<circle cx="288" cy="51" r="33" fill="#eefff7"/>
+<g transform="rotate(-6 288 51)">
+<path d="M255 40h66v22h-66z" fill="#ffd079"/>
+<path d="M257 51h55m-41 23h36m-38 -45h23" stroke="#14645a" stroke-width="8"/>
+</g>
+<path d="M356 33l16 -8m-9 26h16m-35 -34l3 -12" stroke="#317763" stroke-width="3.5" stroke-linecap="round"/></g>
+</svg>

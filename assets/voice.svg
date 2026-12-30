@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="120" viewBox="0 0 480 120">
+<defs><clipPath id="c"><rect width="480" height="120" rx="9"/></clipPath>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1.15" fill="#163754" opacity=".15"/></pattern></defs>
+<g clip-path="url(#c)"><rect width="480" height="120" fill="#3b3254"/>
+<defs><linearGradient id="w"><stop stop-color="#ed99a2"/><stop offset=".48" stop-color="#ffdf91"/><stop offset="1" stop-color="#f099b7"/></linearGradient></defs>
+<g stroke="url(#w)" stroke-width="3.8" stroke-linecap="round"><path d="M-7 58.0 v4.0 M-0.5 58.0 v4.0 M6 58.0 v4.0 M12.5 57.9 v4.2 M19 57.8 v4.3 M25.5 57.4 v5.3 M32 55.4 v9.2 M38.5 55.6 v8.8 M45 50.9 v18.2 M51.5 42.9 v34.1 M58 50.1 v19.7 M64.5 41.6 v36.9 M71 39.6 v40.8 M77.5 52.0 v16.0 M84 47.6 v24.7 M90.5 47.5 v25.1 M97 52.3 v15.4 M103.5 38.3 v43.4 M110 32.8 v54.4 M116.5 44.1 v31.9 M123 21.8 v76.5 M129.5 31.1 v57.8 M136 47.0 v25.9 M142.5 39.7 v40.5 M149 50.3 v19.3 M155.5 55.6 v8.9 M162 53.4 v13.2 M168.5 50.8 v18.3 M175 49.7 v20.6 M181.5 47.3 v25.4 M188 56.7 v6.5 M194.5 57.9 v4.2 M201 58.0 v4.0 M207.5 58.0 v4.0 M214 58.0 v4.0 M220.5 58.0 v4.0 M227 58.0 v4.0 M233.5 58.0 v4.0 M240 57.9 v4.1 M246.5 57.9 v4.2 M253 57.3 v5.4 M259.5 55.1 v9.8 M266 55.0 v10.0 M272.5 46.0 v28.0 M279 33.0 v54.0 M285.5 43.7 v32.6 M292 21.3 v77.4 M298.5 20.4 v79.2 M305 45.4 v29.2 M311.5 38.1 v43.7 M318 47.4 v25.1 M324.5 54.9 v10.2 M331 48.8 v22.3 M337.5 44.9 v30.2 M344 47.5 v25.0 M350.5 27.4 v65.1 M357 38.4 v43.1 M363.5 49.6 v20.7 M370 46.1 v27.8 M376.5 52.6 v14.7 M383 53.8 v12.4 M389.5 46.5 v26.9 M396 50.5 v19.0 M402.5 51.0 v18.1 M409 45.4 v29.3 M415.5 53.0 v14.0 M422 54.1 v11.8 M428.5 53.9 v12.3 M435 57.0 v6.0 M441.5 57.4 v5.3 M448 57.6 v4.8 M454.5 57.9 v4.1 M461 58.0 v4.1 M467.5 58.0 v4.0 M474 58.0 v4.0 M480.5 58.0 v4.0 M487 58.0 v4.0 "/></g>
+<circle cx="235" cy="60" r="41" fill="#211f36" stroke="#ffda8b" stroke-width="2"/>
+<rect x="225" y="33" width="20" height="34" rx="10" fill="#ffdb90"/>
+<path d="M216 55a19 19 0 0 0 38 0M235 75v11m-9 0h18" stroke="#ffdb90" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+</svg>
