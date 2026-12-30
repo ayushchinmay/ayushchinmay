@@ -1,0 +1,57 @@
+name: Refresh Dusk activity
+
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/activity.py"
+      - ".github/workflows/activity.yml"
+      - "README.md"
+
+permissions:
+  contents: write
+
+concurrency: dusk-activity
+
+jobs:
+  refresh:
+    if: github.repository == 'ayushchinmay/ayushchinmay' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: .github
+      - name: Render the public contribution calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          gh api graphql -F login=ayushchinmay -f query='
+            query($login: String!) {
+              user(login: $login) {
+                repositories(privacy: PUBLIC, ownerAffiliations: [OWNER]) { totalCount }
+                contributionsCollection {
+                  contributionCalendar {
+                    totalContributions
+                    weeks { contributionDays { date contributionLevel } }
+                  }
+                }
+              }
+            }' | python3 .github/activity.py > "$RUNNER_TEMP/activity.svg"
+      - name: Update the image on the activity branch if it changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          endpoint="repos/$GITHUB_REPOSITORY/contents/activity.svg"
+          file="$RUNNER_TEMP/activity.svg"
+          old=$(gh api "$endpoint?ref=activity" --jq .sha)
+          if [[ "$old" != "$(git hash-object "$file")" ]]; then
+            gh api --method PUT "$endpoint" -f branch=activity -f sha="$old" \
+              -f message="Refresh public activity" -f content="$(base64 -w0 "$file")" --silent
+          fi

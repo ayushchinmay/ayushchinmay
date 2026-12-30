@@ -1,90 +1,96 @@
-<img src="assets/coast.svg" width="100%" alt="Ayush Chinmay · Computer and Electrical Engineer">
+<img src="assets/header.png" alt="Ayush Chinmay — Computer and Electrical Engineer" width="100%">
 
-Hi, I’m Ayush. I like messing around with electronics and signal processing. Lately I’ve been building AI tools that run locally on my PC or in a browser. I also make web games, including [one where you can fish off a pier](https://ayushchinmay.github.io/Third-Spaces/).
+<p align="center">I’m a computer and electrical engineer. I like tinkering with electronics and figuring out what’s hiding in a noisy signal. Lately I’ve been building local AI tools and making games for the web.</p>
 
-[AI tools](#user-content-ai-tools) &nbsp; · &nbsp; [ECE](#user-content-ece-and-signal-processing) &nbsp; · &nbsp; [Games](#user-content-games-and-simulations) &nbsp; · &nbsp; [Contributions](#user-content-contributions)
+<p align="center"><a href="https://github.com/ayushchinmay?tab=repositories&amp;sort=updated">Repositories</a> · <a href="#user-content-skills-and-tech-stack">Skills</a> · <a href="#user-content-activity">Activity</a> · <a href="https://ayushchinmay.myportfolio.com/">Portfolio</a></p>
 
-## AI tools
+### AI tools
 
 <table>
 <tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/ayushchinmay/Open-Computer-Use"><img src="assets/cursor.svg" width="100%" alt="Find a command in Excel"></a>
-  <h3><a href="https://github.com/ayushchinmay/Open-Computer-Use">Open Computer Use</a></h3>
-  <p>Ask this Windows assistant to find “Freeze Panes” in Excel and follow the cursor.</p>
-  <a href="https://github.com/ayushchinmay/Open-Computer-Use/releases/latest"><img src="assets/releases.svg" alt="Releases for Open Computer Use" width="113"></a>
+<td valign="top" width="50%">
+  <p><strong><a href="https://github.com/ayushchinmay/Open-Computer-Use">Open Computer Use</a></strong></p>
+  <p>Find a command in a Windows app and follow the cursor to it.</p>
+  <a href="https://github.com/ayushchinmay/Open-Computer-Use/releases/latest"><img src="assets/releases.svg" alt="Releases — Open Computer Use" width="99"></a>
 </td>
-<td width="50%" valign="top">
-  <a href="https://ayushchinmay.github.io/SpyGlass/"><img src="assets/spyglass.svg" width="100%" alt="A closer look at a highlighted sentence"></a>
-  <h3><a href="https://github.com/ayushchinmay/SpyGlass">SpyGlass</a></h3>
-  <p>Inspect possible signs of AI writing sentence by sentence and revise offline.</p>
-  <a href="https://ayushchinmay.github.io/SpyGlass/"><img src="assets/try-live.svg" alt="Try Live — SpyGlass" width="101"></a>
+<td valign="top" width="50%">
+  <p><strong><a href="https://github.com/ayushchinmay/SpyGlass">SpyGlass</a></strong></p>
+  <p>Review a draft offline, inspect flagged sentences and compare edits.</p>
+  <a href="https://ayushchinmay.github.io/SpyGlass/"><img src="assets/live.svg" alt="Try Live — SpyGlass" width="92"></a>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-  <a href="https://ayushchinmay.github.io/neutts-voice-demo/"><img src="assets/voice.svg" width="100%" alt="Microphone and speech waveform"></a>
-  <h3><a href="https://github.com/ayushchinmay/neutts-voice-demo">Read It in My Voice</a></h3>
-  <p>Read one sentence aloud. Hear NeuTTS read a new passage in your voice, right in the browser.</p>
-  <a href="https://ayushchinmay.github.io/neutts-voice-demo/"><img src="assets/try-live.svg" alt="Try Live — Read It in My Voice" width="101"></a>
+<td valign="top" width="50%">
+  <p><strong><a href="https://github.com/ayushchinmay/Local-TTS">Local-TTS</a></strong></p>
+  <p>Hear NeuTTS or Pocket TTS read a passage in your voice, right in the browser.</p>
+  <a href="https://ayushchinmay.github.io/Local-TTS/"><img src="assets/live.svg" alt="Try Live — Local-TTS" width="92"></a>
 </td>
-<td width="50%" valign="top">
-  <a href="https://ayushchinmay.github.io/Pairwise-Image-Compare-Tool/"><img src="assets/ranker.svg" width="100%" alt="Two variations of the same mountain scene"></a>
-  <h3><a href="https://github.com/ayushchinmay/Pairwise-Image-Compare-Tool">Pairwise Image Ranker</a></h3>
-  <p>I built this to compare my ComfyUI images in pairs and see which settings worked best.</p>
-  <a href="https://ayushchinmay.github.io/Pairwise-Image-Compare-Tool/"><img src="assets/try-live.svg" alt="Try Live — Pairwise Image Ranker" width="101"></a>
+<td valign="top" width="50%">
+  <p><strong><a href="https://github.com/ayushchinmay/Pairwise-Image-Compare-Tool">Pairwise Image Ranker</a></strong></p>
+  <p>Pick your favorite image in each pair, then see which settings won.</p>
+  <a href="https://ayushchinmay.github.io/Pairwise-Image-Compare-Tool/"><img src="assets/live.svg" alt="Try Live — Pairwise Image Ranker" width="92"></a>
 </td>
 </tr>
 </table>
 
-[Local LLM benchmarks on an RTX 5070 Ti](https://github.com/ayushchinmay/Hermes-LLM-Benchmarks) · [My ComfyUI workflow](https://github.com/ayushchinmay/ComfyUI_Img2Img_Workflow)
+<p><a href="https://github.com/ayushchinmay/Hermes-LLM-Benchmarks">Local LLM benchmarks on an RTX 5070 Ti</a> · <a href="https://github.com/ayushchinmay/ComfyUI_Img2Img_Workflow">ComfyUI workflow</a></p>
 
-## ECE and signal processing
+### ECE and signal processing
 
 <table>
 <tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/ayushchinmay/AutomatedFrequencyResponsePlotter/blob/main/Data/Bode_11-27-2023_18-22-26.csv"><img src="assets/sweep.svg" width="100%" alt="Measured circuit gain falls from +4 dB at 100 Hz to about −4 dB at 1 kHz. Open the raw measurements."></a>
-  <h3><a href="https://github.com/ayushchinmay/AutomatedFrequencyResponsePlotter">Frequency Response Plotter</a></h3>
-  <p>My Python script runs a frequency sweep on an oscilloscope and plots the circuit’s gain and phase. The graph above links to the measurements.</p>
+<td valign="top" width="50%">
+  <p><strong><a href="https://github.com/ayushchinmay/AutomatedFrequencyResponsePlotter">Frequency Response Plotter</a></strong></p>
+  <p>A Python script runs a frequency sweep on my oscilloscope and plots gain and phase. <a href="https://github.com/ayushchinmay/AutomatedFrequencyResponsePlotter/blob/main/Data/Bode_11-27-2023_18-22-26.csv">Sample data</a></p>
 </td>
-<td width="50%" valign="top">
-  <a href="https://github.com/ayushchinmay/UWB-Scooter-Proximity-Alert"><img src="assets/ranging.svg" width="100%" alt="A scooter and a portable tag exchange radio pulses"></a>
-  <h3><a href="https://github.com/ayushchinmay/UWB-Scooter-Proximity-Alert">UWB Scooter Alert</a></h3>
-  <p>Our team used ultra-wideband radios to warn blind and low-vision pedestrians of approaching scooters. We won first place in MSU’s fall 2023 ECE Senior Design competition.</p>
+<td valign="top" width="50%">
+  <p><strong><a href="https://github.com/ayushchinmay/UWB-Scooter-Proximity-Alert">UWB Scooter Alert</a></strong></p>
+  <p>We used UWB radios to warn blind and low-vision pedestrians of approaching scooters. Our team won first place at MSU’s fall 2023 ECE Senior Design competition.</p>
 </td>
 </tr>
 </table>
 
-[Raspberry Pi camera and audio projects](https://github.com/ayushchinmay/Raspberry-Pi) · [ESP32 weather station](https://github.com/ayushchinmay/FirebaseDeskWeatherStation)
+<p><a href="https://github.com/ayushchinmay/Raspberry-Pi">Raspberry Pi camera and audio projects</a> · <a href="https://github.com/ayushchinmay/FirebaseDeskWeatherStation">ESP32 weather station</a></p>
 
-## Games and simulations
+I’ve also coauthored papers on [fiber-optic bolometry](https://doi.org/10.1063/5.0325054), [ultrasonic sensing](https://doi.org/10.1109/JSEN.2026.3665196) and [optical sensor crosstalk](https://doi.org/10.1364/AO.566889). [ORCID](https://orcid.org/0009-0004-3536-2383)
+
+### Games and simulations
 
 <table>
 <tr>
-<td width="50%" valign="top">
-  <a href="https://ayushchinmay.github.io/Third-Spaces/"><img src="assets/island.jpg" width="100%" alt="The beach and striped lighthouse in Third Spaces"></a>
-  <h3><a href="https://github.com/ayushchinmay/Third-Spaces">Third Spaces</a></h3>
-  <p>Play mini golf, go fishing or hike up to the lighthouse from my banner.</p>
-  <a href="https://ayushchinmay.github.io/Third-Spaces/"><img src="assets/try-live.svg" alt="Try Live — Third Spaces" width="101"></a>
+<td valign="top" width="50%">
+  <p><strong><a href="https://github.com/ayushchinmay/Third-Spaces">Third Spaces</a></strong></p>
+  <p>Explore a 3D island, fish off the pier or play a round of mini golf.</p>
+  <a href="https://ayushchinmay.github.io/Third-Spaces/"><img src="assets/live.svg" alt="Try Live — Third Spaces" width="92"></a>
 </td>
-<td width="50%" valign="top">
-  <a href="https://ayushchinmay.github.io/Cellular-Automata/"><img src="assets/rule-30.svg" width="100%" alt="Rule 30 starting from a single live cell"></a>
-  <h3><a href="https://github.com/ayushchinmay/Cellular-Automata">Cellular Automata</a></h3>
-  <p>Run Conway’s Game of Life on a photo or grow digital creatures in Lenia.</p>
-  <a href="https://ayushchinmay.github.io/Cellular-Automata/"><img src="assets/try-live.svg" alt="Try Live — Cellular Automata" width="101"></a>
+<td valign="top" width="50%">
+  <p><strong><a href="https://github.com/ayushchinmay/Cellular-Automata">Cellular Automata</a></strong></p>
+  <p>Run Game of Life on a photo or grow creatures in Lenia.</p>
+  <a href="https://ayushchinmay.github.io/Cellular-Automata/"><img src="assets/live.svg" alt="Try Live — Cellular Automata" width="92"></a>
 </td>
 </tr>
 </table>
 
-## Contributions
+### Contributions
 
-**[Whisper Windows](https://github.com/ramamoo3/Whisper-Windows)** · I worked on [offline meeting notes](https://github.com/ramamoo3/Whisper-Windows/commit/71a392d5f5a8d9c0dfb3790aeb47085e3a2aeaa3), [undoable speaker corrections](https://github.com/ramamoo3/Whisper-Windows/commit/14a3342ac088cf190f1d95bb6dfcdd331ea10aab) and [recording recovery](https://github.com/ramamoo3/Whisper-Windows/commit/2195b6a3cac32a41b6c4400571c660c44425e7ec).
+<p><strong><a href="https://github.com/ramamoo3/Whisper-Windows">Whisper Windows</a></strong><br>
+I worked on <a href="https://github.com/ramamoo3/Whisper-Windows/commit/71a392d5f5a8d9c0dfb3790aeb47085e3a2aeaa3">offline meeting notes</a>, <a href="https://github.com/ramamoo3/Whisper-Windows/commit/14a3342ac088cf190f1d95bb6dfcdd331ea10aab">speaker corrections</a> and <a href="https://github.com/ramamoo3/Whisper-Windows/commit/2195b6a3cac32a41b6c4400571c660c44425e7ec">recording recovery</a>.</p>
 
-**[Sunny Resort 3D](https://github.com/agenthermes-25/sunny-resort-3d)** · My [initial release](https://github.com/agenthermes-25/sunny-resort-3d/commit/32d4269844849704187f3b530910cd9a0fb2fdc1) included four tennis venues and a controller tutorial.
+<p><a href="https://agenthermes-25.github.io/sunny-resort-3d/"><img align="right" src="assets/live.svg" alt="Try Live — Sunny Resort 3D" width="92"></a><strong><a href="https://github.com/agenthermes-25/sunny-resort-3d">Sunny Resort 3D</a></strong><br>
+I contributed the <a href="https://github.com/agenthermes-25/sunny-resort-3d/commit/32d4269844849704187f3b530910cd9a0fb2fdc1">initial release</a> with four tennis venues and a controller tutorial.</p>
 
-<a href="https://agenthermes-25.github.io/sunny-resort-3d/"><img src="assets/try-live.svg" alt="Try Live — Sunny Resort 3D" width="101"></a>
+### Skills and tech stack
 
----
+| What I work on | Tools I use |
+| :--- | :--- |
+| **Embedded systems**<br>Measuring wing deflection with seven motion sensors on one ESP32 | C, C++, ESP32, I²C, Arduino, Raspberry Pi |
+| **Circuit design**<br>Analog filters, signal conditioning and flexible PCBs | KiCad, EAGLE, LTspice, Qucs |
+| **Signal processing**<br>Capturing and analyzing 16 channels of sensor data in real time | Python, MATLAB, NumPy, SciPy, LabVIEW, NI DAQ |
+| **Local AI**<br>Running speech and language models on a PC or in a browser | Ollama, Trans&#8203;formers.js, WebLLM, Web&#8203;Assembly |
+| **Web development**<br>Interactive tools, simulations and 3D games | TypeScript, React, Vite, Three.js, FastAPI |
 
-[All repositories](https://github.com/ayushchinmay?tab=repositories) · [Portfolio](https://ayushchinmay.myportfolio.com/) · [ORCID](https://orcid.org/0009-0004-3536-2383)
+### Activity
+
+<a href="https://github.com/ayushchinmay#js-contribution-activity-description"><img src="https://raw.githubusercontent.com/ayushchinmay/ayushchinmay/activity/activity.svg" width="100%" alt="My GitHub contributions over the past year and public repository count. Open the interactive calendar."></a>
+
+<p align="center"><a href="https://github.com/ayushchinmay#js-contribution-activity-description">Full calendar</a> · <a href="https://github.com/ayushchinmay#js-contribution-activity">Timeline</a> · <a href="https://github.com/ayushchinmay?tab=repositories&amp;sort=updated">All repositories</a></p>
