@@ -2,7 +2,7 @@
 
 Hi, I’m Ayush. I like messing around with electronics and signal processing. Lately I’ve been building AI tools that run locally on my PC or in a browser. I also make web games, including [one where you can fish off a pier](https://ayushchinmay.github.io/Third-Spaces/).
 
-[AI tools](#ai-tools) &nbsp; · &nbsp; [ECE](#ece-and-signal-processing) &nbsp; · &nbsp; [Games](#games-and-simulations) &nbsp; · &nbsp; [Contributions](#contributions)
+[AI tools](#user-content-ai-tools) &nbsp; · &nbsp; [ECE](#user-content-ece-and-signal-processing) &nbsp; · &nbsp; [Games](#user-content-games-and-simulations) &nbsp; · &nbsp; [Contributions](#user-content-contributions)
 
 ## AI tools
 
