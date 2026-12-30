@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="106" viewBox="0 0 256 106"><title>Frequency Response Plotter · Plot gain and phase from a scope sweep.</title>
+<style>text{font-family:"Segoe UI",Arial,sans-serif;fill:#343741}.name{fill:#0969da;font-weight:600}.line{fill:none;stroke:#cbc7d6;stroke-width:1}.aux{fill:#0969da}@media(prefers-color-scheme:dark){text{fill:#d3d6e0}.name,.aux{fill:#78bcff}.line{stroke:#484259}}</style>
+<path class="line" d="M12.5 5.5H256M256 100.5H12.5Q5.5 100.5 5.5 93.5V12.5Q5.5 5.5 12.5 5.5"/>
+<image x="18" y="28" width="40" height="40" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALAAAACwCAYAAACvt+ReAAACNElEQVR42u3dsQ3CMBRFUY9CxxhUbMAq7MEU1OkzBaKkY5GwgS3F+vqxOVd6NSg+FZZCKZIkSZIkSZIkSZIkSZIkSZIkSZIkSZIkSZIkSZIkSZIkabjOp8tmtncAG8AAG8BmABvAABvAABvAZvmAW19gfX7Mdi8cOMAGsBnABjDABjDABrAZwAZwOGA/1scuGxjABjDAAAMMMMAAAwwwwAYwwAADDDDAAEcf4PJ9Vwdw3/lsr0d10T4ABhhggAEGGGCAAQYYYIABBhhggAEGGOD5AfcCnR14NNDepb/4BGCAAQYYYIABBhhggAEGGGCAAQYYYIABBthFhosMgAEGGGCAAQYYYIABBhhggAEGGGCAAQa46wu2AGUDO/rnt+bFJgADDDDAAAMMMMAAAwwwwAADDDDAAAMMsBdcz32R4o8OAQYYYIABBhhggAEGGGCAAQYYYIABBhhggAGu7Xa9hw5ggAEGGGCAAQYYYIABBhhggAEGGGCAAQb434G7yAAYYIABBhhggAEGGGCAAQYYYIABBhhggAE2FxkAAwwwwAADbAADbAADDDDAAAMMsAEMMMAuMgAGGGCAAQbYAAYYYIABBhhgyAAG2ADOAmwGsAEMsAEMsAFsBrABDLAB7BDs2IB7gZulAgXYADYD2AAG2AAG2AA2A9gAHh54kfPxgAB2Ph6Q8wEYYOfjAcn5eEAAOx8PyPkADLDzkSRJkiRJkiRJkiRJkiRJkiRJkiRJkiRJ0nj9ACPzgMdPsxX6AAAAAElFTkSuQmCC"/>
+<text x="70" y="29" font-size="15" class="name">Frequency Response</text>
+<text x="70" y="49" font-size="15" class="name">Plotter</text>
+<text x="70" y="69" font-size="14" class="">Plot gain and phase from a</text>
+<text x="70" y="87" font-size="14" class="">scope sweep.</text>
+</svg>

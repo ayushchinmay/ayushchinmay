@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="236" height="128" viewBox="0 0 236 128"><title>Sweet Somethings · A Chrome extension that displays love notes on a timer.</title>
+<style>text{font-family:"Segoe UI",Arial,sans-serif;fill:#343741}.name{fill:#0969da;font-weight:600}.line{fill:none;stroke:#cbc7d6;stroke-width:1}.aux{fill:#0969da}@media(prefers-color-scheme:dark){text{fill:#d3d6e0}.name,.aux{fill:#78bcff}.line{stroke:#484259}}</style>
+<path class="line" d="M12.5 5.5H223.5Q230.5 5.5 230.5 12.5V115.5Q230.5 122.5 223.5 122.5H12.5Q5.5 122.5 5.5 115.5V12.5Q5.5 5.5 12.5 5.5"/>
+<image x="14" y="42" width="34" height="34" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALAAAACwCAYAAACvt+ReAAACKUlEQVR42u3cwQnCMBiG4Y7izTF6cgNXcASLu3h3CUcQJ3ALT97qBg3kJyRNnhe+Y0sozy3QaZIkSZIkSZIkSZIkSZIkSZIkSZIkSZIkSVKXHQ/zapY7gA1ggA1gM4ANYIANYIANYLP6gFMHeD4+ZtkrDhxgA9gMYAMYYAMYYAPYDGADuDrg92XZXOr58+m6OUgABtgABtgABhhggA1ggA1ggA1ggAF2kWEAmwFsAANsAANsAJsBbAADbACb7fTHJz6iAWwGsAEMsAFsBrAZwAZwGPD6fZllD2ADGGAD2AxgAxhgAxhgA9gM4OhSP06JrvfzAQwwwAADDDDAAAMMMMAAAwwwwAADDDDAALcO9He/FV0UWO3zAQwwwAADDDDAAAMMMMAAAwwwwAADDDDAAO8dcPT9pYEBDDDAAAMMMMAAAwwwwAADDDDAAAMMMMAAA9z2RQbAAAMMMMAAAwwwwAADDDDAAAMMMMAAAwwwwICPDBRggAEGGGCAAQYYYIABBhhggAEGGGCAAQYY8L6BAgwwwAADDDDAAAMMMMAAAwwwwAADDDDAAI8OvHegAAMMMMAAAwwwwAADDDDAAAMMMMAAAwwwwL0DHx0owAADDDDAAAMMMMAAAwwwwAADDDDAAAMMsAEMsAEMsAFsBrABDLABDLABbFYXcBS4WVWgABvAZgAbwAAbwAAbwGYAG8CSJEmSJEmSJEmSJEmSJEmSJEmSJEmSJElqsz9UEcj7Pl5XyQAAAABJRU5ErkJggg=="/>
+<text x="56" y="44" font-size="14" class="name">Sweet Somethings</text>
+<text x="56" y="61" font-size="13" class="">A Chrome extension that</text>
+<text x="56" y="77" font-size="13" class="">displays love notes on a</text>
+<text x="56" y="93" font-size="13" class="">timer.</text>
+</svg>

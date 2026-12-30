@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="156" height="144" viewBox="0 0 156 144"><title>Local-TTS · Read text aloud in your voice.</title>
+<style>text{font-family:"Segoe UI",Arial,sans-serif;fill:#343741}.name{fill:#0969da;font-weight:600}.line{fill:none;stroke:#cbc7d6;stroke-width:1}.aux{fill:#0969da}@media(prefers-color-scheme:dark){text{fill:#d3d6e0}.name,.aux{fill:#78bcff}.line{stroke:#484259}}</style>
+<path class="line" d="M12.5 5.5H156M156 138.5H12.5Q5.5 138.5 5.5 131.5V12.5Q5.5 5.5 12.5 5.5"/>
+<image x="14" y="53" width="28" height="28" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALAAAACwCAYAAACvt+ReAAACVklEQVR42u3csa3CQBBF0S2FjDKohhJAlEFOHeQ0QEA3ZKYDLHk1emv7XGlT9D1z+MkityZJkiRJkiRJkiRJkiRJkiRJCzseTtPIx4YEsAAGWAADLIAlgAUwwAIYYNUC/T5upQdwASyAARbAAAtggAWwAAZYAAOsWsDT5x49vcBtGGCABTDAAhhgASyAARbAAAtggAEGWAADLIABFsAAAwywAAZYAAMsgLVnwO/ztesAXLsfgAEGGGCAAQYYYIABBhhggAEGGGCAAQYYYBcZ655/9fNdnq/p3wEYYIABBhhggAEGGGCAAQYYYIABBhhggLcP2EVG9h9E+vmGBw4wwAADDDDAAAMMMMAAAwwwwAADDDDAALvICF80zP391YB7AQIMMMAAAwwwwAADDDDAAAMMMMAAAwwwwHnAvQ+4d8BpoOmLjLnPBxhggAEGGGCAAQYYYIABBhhggAEGGGCAtw94bkHpAzDAAAMMMMAAAwwwwAADDDDAAAMMMMAAAwxwdoHVQNPP7wftAAMMMMAAAwwwwAADDDDAAAMMMMAAAwxw+sUmoy84DTQ9fy+4BhhggAEGGGCAAQYYYIABBhhggAEGGGCA0wNe+2mDl36+4YECDDDAAAMMMMAAAwwwwAADDDDAAAMMMMCr/4I0mZ8FmJ8swPxkAeZnATI/CzA/WYD5yQLMzwIkgCWABTDAAlgCWAJYAEsASwBLAAtgCWAJYAEMsACWFgHzYhMBDLAABlgAC2CABTDAAhhgASxJkiRJkiRJkiRJkiRJkiRJkiRJkiRJkiTtsB8KYWatJDax2QAAAABJRU5ErkJggg=="/>
+<text x="50" y="59" font-size="13" class="name">Local-TTS</text>
+<text x="50" y="76" font-size="12" class="">Read text aloud</text>
+<text x="50" y="92" font-size="12" class="">in your voice.</text>
+</svg>

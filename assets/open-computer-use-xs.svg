@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="156" height="144" viewBox="0 0 156 144"><title>Open Computer Use · Find a command in a Windows app.</title>
+<style>text{font-family:"Segoe UI",Arial,sans-serif;fill:#343741}.name{fill:#0969da;font-weight:600}.line{fill:none;stroke:#cbc7d6;stroke-width:1}.aux{fill:#0969da}@media(prefers-color-scheme:dark){text{fill:#d3d6e0}.name,.aux{fill:#78bcff}.line{stroke:#484259}}</style>
+<path class="line" d="M12.5 5.5H156M156 138.5H12.5Q5.5 138.5 5.5 131.5V12.5Q5.5 5.5 12.5 5.5"/>
+<image x="14" y="53" width="28" height="28" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALAAAACwCAYAAACvt+ReAAACXElEQVR42u3asRGCQBCGUUoxswwjO7AJC7AHQ6swsQRLMDK2CxvACvCCnZtblvfN/CEzAg8TmCZJkiRJkiRJkiRJkiRJkiRJkiRJkiRJkiSVbL87zGZLA9gABtgABtgANoABNoABNoABtvyAWz/wef+YLW44cIANYAMYYAMYYAMYYAPYAAbYAO4O+HS8WOEBbAADbAADbAADDDDABjDABjDABnDrAlzPD0s8gAEGGGADGGADGGCAAQYYYIANYIANYIABBtgABtgABtgABhhggA1ggA1ggAEGeMuAW9cPYIABBhhggAEGGGCAAQYYYIABBhhggAEGGODagLMDBxhggAEGGGCAAQYYYIABBhhggAEGGGCAAQY4Bnj+vv5uNHCAAQYYYIABBhhggAEGGGCAAQYYYIABBhhggPsCHg0cYIABBhhggAEGGGCAAQYYYIABBhhggAEGOAq4+noDjgKPnh/AAAMMMMAAAwwwwAADDDDAAAMMMMAAAwzw1jcacBR47/MHGGCAAQYYYAMYYIABBhhggAEGGGADGGCA1w0cYIABBhhggAEGGGCAAQYYYIABBhhggAHODzgKfO3bOuAo8Cl7AAMMMMAAAwwwwAADDDDAAAMMMMAAAwxw+aoDjj7AhAAMsAAGWAADDDDAAhhgAQywAAZ4dNU/aG8e/76FBjDAAAtggAEGGGCAAQYYYIAFMMAAAwxw9hcNBjjAAAMMMMACGGCADWCAAQYYYIAFMMDK/ABm/wNwBwEGWAADLIABFsACGGABDLAABliSJEmSJEmSJEmSJEmSJEnSsH7OmATVUpVbVwAAAABJRU5ErkJggg=="/>
+<text x="50" y="43" font-size="13" class="name">Open</text>
+<text x="50" y="60" font-size="13" class="name">Computer Use</text>
+<text x="50" y="77" font-size="12" class="">Find a command</text>
+<text x="50" y="93" font-size="12" class="">in a Windows</text>
+<text x="50" y="109" font-size="12" class="">app.</text>
+</svg>

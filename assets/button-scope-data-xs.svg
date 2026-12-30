@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="80" height="144" viewBox="0 0 80 144"><title>Sample frequency sweep data</title>
+<style>text{font-family:"Segoe UI",Arial,sans-serif;fill:#343741}.name{fill:#0969da;font-weight:600}.line{fill:none;stroke:#cbc7d6;stroke-width:1}.aux{fill:#0969da}@media(prefers-color-scheme:dark){text{fill:#d3d6e0}.name,.aux{fill:#78bcff}.line{stroke:#484259}}</style>
+<path class="line" d="M0 5.5H67.5Q74.5 5.5 74.5 12.5V131.5Q74.5 138.5 67.5 138.5H0"/>
+<rect x="8.5" y="58.5" width="54" height="27" rx="5" class="line"/>
+<text text-anchor="middle" class="aux" font-size="12" x="35.0" y="76">CSV ↗</text>
+</svg>

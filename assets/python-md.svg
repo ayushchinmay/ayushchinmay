@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350" height="106" viewBox="0 0 350 106"><title>Misc Python Tools · Build color gradients and plot CSV or NanoVNA data.</title>
+<style>text{font-family:"Segoe UI",Arial,sans-serif;fill:#343741}.name{fill:#0969da;font-weight:600}.line{fill:none;stroke:#cbc7d6;stroke-width:1}.aux{fill:#0969da}@media(prefers-color-scheme:dark){text{fill:#d3d6e0}.name,.aux{fill:#78bcff}.line{stroke:#484259}}</style>
+<path class="line" d="M12.5 5.5H337.5Q344.5 5.5 344.5 12.5V93.5Q344.5 100.5 337.5 100.5H12.5Q5.5 100.5 5.5 93.5V12.5Q5.5 5.5 12.5 5.5"/>
+<image x="18" y="28" width="40" height="40" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALAAAACwCAYAAACvt+ReAAACAklEQVR42u3dQQ2DMACGUaRwmwxOOJiFSQAdqMDEJCw77IwLDBQHbQIhXdv3Jf+RhJB3K4GukyRJkiRJkiRJkiRJkiRJkiRJkiRJkiRJUpU9+iGYnR3ABjDABrAZwAYwwAYwwAawWX7AqRt4r5vZ6d0OHGAD2AxgAxhgAxhgA9gMYAM4O+Dva44udf1znKKDBGCADWCADWCAAQbYAAbYAAbYAAYYYAcZBrAZwAYwwAYwwAawGcAGMMAGsFmhHz7xEA1gM4ANYIANYDOAzQA2gC8DTr1QbhYbwAYwwAawGcAGMMAGMMAGsBnABjDABjDABrAZwAYwwAYwwAawAVw34PBbooMAYIANYIANYIABBtgABtgABtgABhjgug8yAAcYYAMYYAMYYIABBhhggA1ggA1ggAFu+4V2wAEG2AAG2AAGGGCAAQYYYAMYYAMYYIDb/rAJ4AADbAADDDDAAAMMMMAAA2wAAwwwwAAD7CDDAAbYAAYYYIABBhhgAxhgAxhggAE2gNsFGvZP0QMYYIABBhhggAEGGGCAAQYYYIABBhhggAH2o0MDGGADGGCAATaAATaAATaAAQYYYAPYDGADGGADGGAD2AxgAxhgAxhgKxfwVeBmWYECbACbAWwAA2wAA2wAmwFsAEuSJEmSJEmSJEmSJEmSJEmSJEmSJEmSJOk/OwBKw3oGrwum6gAAAABJRU5ErkJggg=="/>
+<text x="70" y="39" font-size="15" class="name">Misc Python Tools</text>
+<text x="70" y="59" font-size="14" class="">Build color gradients and plot CSV or</text>
+<text x="70" y="77" font-size="14" class="">NanoVNA data.</text>
+</svg>

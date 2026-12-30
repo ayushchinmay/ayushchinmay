@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="194" height="126" viewBox="0 0 194 126"><title>Cellular Automata · Run Game of Life or Lenia.</title>
+<style>text{font-family:"Segoe UI",Arial,sans-serif;fill:#343741}.name{fill:#0969da;font-weight:600}.line{fill:none;stroke:#cbc7d6;stroke-width:1}.aux{fill:#0969da}@media(prefers-color-scheme:dark){text{fill:#d3d6e0}.name,.aux{fill:#78bcff}.line{stroke:#484259}}</style>
+<path class="line" d="M12.5 5.5H194M194 120.5H12.5Q5.5 120.5 5.5 113.5V12.5Q5.5 5.5 12.5 5.5"/>
+<image x="14" y="44" width="28" height="28" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALAAAACwCAYAAACvt+ReAAABx0lEQVR42u3csQ2AIBRFUUaxcwzXchd7l2AUF6HDDbQwPwick9C/kFtpQkoAAAAAAAAAAAAAAAAAAAAAMKB12WrkccMIGASMgAWMgEHAIGAELGDaBlqOPfQIHAEjYAEjYAEjYAEjYAQsYAQsYAQMAkbAAkbAAkbAIGAELGAELGAEjIAFjIAFjIAFjIARsIARsIARMMQE7mETBAwCBgEjYAEjYBAwCBgAAAAAACCKHzEIWMAIGASMgAWMgAWMgEHAjB2oh1kQsIARMAgYAQsYAQsYAYOAEbCAEbCAETACFjACFjACFjACRsACRsACRsAgYAQsYAQsYASMgAWMgAVMn4F72AQBg4BBwAhYwAgYBAwCBgAAAACAJ71/SLd/8h8ZArBfwAIQsIDtF7AA7BewAOwXsAAELGD7Bfx6Qfm8Qs/XC7a/7X4BC1jAArZfwAKwX8ACELCABSxgAdsvYAHYL2ABCFjA9gtYAPYLWAD2C1gAAhaw/QIWgP0CFoCABSxgAQvYfgELwH4BC0DAAhawgAVsv4AFYL+ABSDg/wbuYRD7BWy/gF2g/QIWgP0CFoD9ArZfwC7QfgELwH4AAAAAAAAAAAAAYFI3sDRJp42ScAgAAAAASUVORK5CYII="/>
+<text x="50" y="51" font-size="14" class="name">Cellular Automata</text>
+<text x="50" y="68" font-size="13" class="">Run Game of Life or</text>
+<text x="50" y="84" font-size="13" class="">Lenia.</text>
+</svg>

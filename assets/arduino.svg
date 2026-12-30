@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="410" height="100" viewBox="0 0 410 100"><title>Arduino Projects · ESP32 and Arduino sketches for fans, RGB lights and sensors.</title>
+<style>text{font-family:"Segoe UI",Arial,sans-serif;fill:#343741}.name{fill:#0969da;font-weight:600}.line{fill:none;stroke:#cbc7d6;stroke-width:1}.aux{fill:#0969da}@media(prefers-color-scheme:dark){text{fill:#d3d6e0}.name,.aux{fill:#78bcff}.line{stroke:#484259}}</style>
+<path class="line" d="M12.5 5.5H397.5Q404.5 5.5 404.5 12.5V87.5Q404.5 94.5 397.5 94.5H12.5Q5.5 94.5 5.5 87.5V12.5Q5.5 5.5 12.5 5.5"/>
+<image x="18" y="25" width="40" height="40" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALAAAACwCAYAAACvt+ReAAACHElEQVR42u3dsa3CMBSG0YxCxxhU2SCreCU2oKKhzwhskQXMBkYiubo2OZ/0l5Ysct5rkMI0SZIkSZIkSZIkSZIkSZIkSZIkSZIkSZIkSZIkSZIkSZKk4bpebtXs1wFsAANsAJsBbAADbAADbACb5QP+doHyeIVumUtzdVubcz72/N7nGw4cYOcBBhhggAECGGDnAQbYeYABBhhggAAeHrDlDmCAAQbYAAbYAAYYYIABBhhgAxhgA9gMYAMYYAMYYAPYDGADGGAD2EOwsQFnL/oDzL7f2e8PMMAAAwwwwAADDDDAAAMMMMAAAwwwwADHA37e3zVzez/g3h9Q9v17/wcCMMAAAwwwwAADDDDAAAMMMMAAAwwwwAAD/O+Azv4HBDDAAAMMMMAAAwwwwAADDDDAAAMMMMAAA+yLDF9kAAwwwAADDDDAAAMMMMAAAwwwwAADDDDAXmzixSbezAMwwAADDDDAAAMMMMAAAwwwwAC7P8AAAOyHDs0vdZoBbAADbAADbACbAWwAA2wAA2wAmwFsAANsAANsABvAABvAABvAx2+Zi3U8gAEGGGADGGADGGCAAQYYYIANYIAN4GjAdVubcz72PMAAAwwwgAAD7DzAAAMMMMAAAwwgwAA7Pz7g0V+AbX1vys5DMIANYIANYIANYDOADWCADWBJkiRJkiRJkiRJkiRJkiRJkiRJkiRJkiRJkiRJkiRJknR8H3ZVo3/zuHiRAAAAAElFTkSuQmCC"/>
+<text x="70" y="36" font-size="15" class="name">Arduino Projects</text>
+<text x="70" y="56" font-size="14" class="">ESP32 and Arduino sketches for fans, RGB lights</text>
+<text x="70" y="74" font-size="14" class="">and sensors.</text>
+</svg>
