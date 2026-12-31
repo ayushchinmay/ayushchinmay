@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="106" viewBox="0 0 256 106"><title>Open Computer Use · Find a command in a Windows app.</title>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="106" viewBox="0 0 256 106"><title>Auralis · Computer use with Local Models</title>
 <style>text{font-family:"Segoe UI",Arial,sans-serif;fill:#343741}.name{fill:#0969da;font-weight:600}.line{fill:none;stroke:#cbc7d6;stroke-width:1}.aux{fill:#0969da}@media(prefers-color-scheme:dark){text{fill:#d3d6e0}.name,.aux{fill:#78bcff}.line{stroke:#484259}}</style>
 <path class="line" d="M12.5 5.5H256M256 100.5H12.5Q5.5 100.5 5.5 93.5V12.5Q5.5 5.5 12.5 5.5"/>
 <image x="18" y="28" width="40" height="40" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALAAAACwCAYAAACvt+ReAAACXElEQVR42u3asRGCQBCGUUoxswwjO7AJC7AHQ6swsQRLMDK2CxvACvCCnZtblvfN/CEzAg8TmCZJkiRJkiRJkiRJkiRJkiRJkiRJkiRJkiSVbL87zGZLA9gABtgABtgANoABNoABNoABtvyAWz/wef+YLW44cIANYAMYYAMYYAMYYAPYAAbYAO4O+HS8WOEBbAADbAADbAADDDDABjDABjDABnDrAlzPD0s8gAEGGGADGGADGGCAAQYYYIANYIANYIABBtgABtgABtgABhhggA1ggA1ggAEGeMuAW9cPYIABBhhggAEGGGCAAQYYYIABBhhggAEGGODagLMDBxhggAEGGGCAAQYYYIABBhhggAEGGGCAAQY4Bnj+vv5uNHCAAQYYYIABBhhggAEGGGCAAQYYYIABBhhggPsCHg0cYIABBhhggAEGGGCAAQYYYIABBhhggAEGOAq4+noDjgKPnh/AAAMMMMAAAwwwwAADDDDAAAMMMMAAAwzw1jcacBR47/MHGGCAAQYYYAMYYIABBhhggAEGGGADGGCA1w0cYIABBhhggAEGGGCAAQYYYIABBhhggAHODzgKfO3bOuAo8Cl7AAMMMMAAAwwwwAADDDDAAAMMMMAAAwxw+aoDjj7AhAAMsAAGWAADDDDAAhhgAQywAAZ4dNU/aG8e/76FBjDAAAtggAEGGGCAAQYYYIAFMMAAAwxw9hcNBjjAAAMMMMACGGCADWCAAQYYYIAFMMDK/ABm/wNwBwEGWAADLIABFsACGGABDLAABliSJEmSJEmSJEmSJEmSJEnSsH7OmATVUpVbVwAAAABJRU5ErkJggg=="/>
-<text x="70" y="39" font-size="15" class="name">Open Computer Use</text>
-<text x="70" y="59" font-size="14" class="">Find a command in a</text>
-<text x="70" y="77" font-size="14" class="">Windows app.</text>
+<text x="70" y="39" font-size="15" class="name">Auralis</text>
+<text x="70" y="59" font-size="14" class="">Computer use with</text>
+<text x="70" y="77" font-size="14" class="">Local Models</text>
 </svg>
