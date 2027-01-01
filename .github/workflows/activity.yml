@@ -1,0 +1,41 @@
+# Redraws the Activity picture every hour. The pictures live on a branch of
+# their own, "live", which holds one commit and is replaced each time.
+name: Activity picture
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/activity.py, .github/workflows/activity.yml]
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: activity
+  cancel-in-progress: true
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Draw
+        run: python3 scripts/activity.py "$RUNNER_TEMP/live"
+      - name: Publish
+        working-directory: ${{ runner.temp }}/live
+        run: |
+          git init -q -b live
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "Activity picture"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" live
+      # GitHub pauses timers in repositories that are quiet for 60 days.
+      - name: Keep the timer on
+        if: github.event_name == 'schedule'
+        run: gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/activity.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}
