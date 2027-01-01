@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="236" height="128" viewBox="0 0 236 128"><title>Hermes LLM Benchmarks · Measure speed and quality of a local LLM across three engines.</title>
+<style>text{font-family:"Segoe UI",Arial,sans-serif;fill:#343741}.name{fill:#0969da;font-weight:600}.line{fill:none;stroke:#cbc7d6;stroke-width:1}.aux{fill:#0969da}@media(prefers-color-scheme:dark){text{fill:#d3d6e0}.name,.aux{fill:#78bcff}.line{stroke:#484259}}</style>
+<path class="line" d="M12.5 5.5H223.5Q230.5 5.5 230.5 12.5V115.5Q230.5 122.5 223.5 122.5H12.5Q5.5 122.5 5.5 115.5V12.5Q5.5 5.5 12.5 5.5"/>
+<image x="14" y="42" width="34" height="34" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALAAAACwCAYAAACvt+ReAAACNUlEQVR42u3dL0sDcRzH8c9E8GnYXJrZZLZYRMzGoXFBMIhBWDAqRrMMi8W8ZNbk2p6G6XwCcoccx/3Z61X1GDvefPnx5dglAAAAAAAM2cgt6Le93cOizc9frZetNrQlAfpMwAgYBAwCRsAgYIg9MGl9T9z2ntcExhECBAwCBgEjYBAwxB449rhd1vQe2QTGEQIEDAJGwCBgEDDEHjj93vN+f933+vuNJ7M0uSc2gXGEAAGDgBEwCBgEDLEHjj1vmZ+X19K/75ydpMt7ZBMYRwgQMAgYAYOAQcAgYAQMAgYBg4ARMAgYBMyG23YLSI3nhas0/TyxCYwjBAgYBIyAQcAgYIg9MOny7z6YwDhCgIBBwCBgBAwCBgGDgBEwCBgEDAJGwCBgSKPviZtPF6XvObt6OvWuuQz3PXJp+T1wq/VyZALjCAECBgGDgBEwCBjidyF6rGrPOZ7Mik3+/iYwjhAgYBAwCBgBg4Ahg98DVz0vm47vKfv++SYwCBgEjIBBwCBgEDCxB27Z5/VBrev37z5UYAKDgEHACBgEDAIGARN7YOJ5ZhMYBAwCRsAgYBAwAobYA/N/50eXta5/fn8wgUHAIGAQMAIGAYOAIfbAZKDPM5vAOEKAgEHACBgEDAKG2APTqOPH21rXv13cmMA4QoCAQcAgYAQMAgYBg4ARMAgYBAwCRsAgYBAwAgYBg4BBwAgYBAwChr+Nqv5hPl0UbhMmMAgYBIyAQcAgYAQMAAAAAADQSb8540tXJt+DGwAAAABJRU5ErkJggg=="/>
+<text x="56" y="44" font-size="14" class="name">Hermes LLM Benchmarks</text>
+<text x="56" y="61" font-size="13" class="">Measure speed and</text>
+<text x="56" y="77" font-size="13" class="">quality of a local LLM</text>
+<text x="56" y="93" font-size="13" class="">across three engines.</text>
+</svg>
