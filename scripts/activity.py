@@ -1,17 +1,23 @@
 """Draws the Activity picture on the profile from the GitHub contribution calendar.
 
-    python scripts/activity.py OUTPUT_FOLDER
+    python activity.py OUTPUT_FOLDER     draws it into a folder
+    python activity.py --publish         draws it and puts it on the profile
 
-Needs a GitHub token in GITHUB_TOKEN. Writes the picture in three widths.
+The picture comes in three widths. They live on the branch "live", which holds
+one commit and is replaced each time. My PC runs --publish once a month, signed
+in through the GitHub command line app. What happened is in last-run.txt.
 """
 import json
-import os
+import subprocess
 import sys
+import time
 import urllib.request
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 USER = "ayushchinmay"
+REPO = f"https://api.github.com/repos/{USER}/{USER}"
+AUTHOR = {"name": "Ayush Chinmay", "email": f"44492262+{USER}@users.noreply.github.com"}
 WEEKS = 53
 COLOURS = {
     "NONE": "#403958",
@@ -48,20 +54,42 @@ NARROW = dict(name="contribution-grid-sm", w=332, h=143, pad=13, top=16, dot=2 /
               foot=(128, 11.5), less=214, key=(222, 120, 9, 13), right=319)
 
 
+def sign_in():
+    """The sign-in that the GitHub command line app keeps for this account."""
+    try:
+        done = subprocess.run(["gh", "auth", "token", "--user", USER], capture_output=True, text=True, timeout=60,
+                              creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
+    except FileNotFoundError:
+        raise RuntimeError("the GitHub command line app (gh) is missing") from None
+    if done.returncode or not done.stdout.strip():
+        raise RuntimeError(f"not signed in to GitHub as {USER}: run gh auth login")
+    return done.stdout.strip()
+
+
+def call(token, url, data, method="POST"):
+    request = urllib.request.Request(url, data=json.dumps(data).encode(), method=method, headers={
+        "Authorization": f"Bearer {token}", "Content-Type": "application/json", "Accept": "application/vnd.github+json"})
+    with urllib.request.urlopen(request, timeout=60) as reply:
+        return json.load(reply)
+
+
 def fetch(token):
-    request = urllib.request.Request(
-        "https://api.github.com/graphql",
-        data=json.dumps({"query": QUERY, "variables": {"user": USER}}).encode(),
-        headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
-    )
-    with urllib.request.urlopen(request, timeout=30) as reply:
-        answer = json.load(reply)
+    answer = call(token, "https://api.github.com/graphql", {"query": QUERY, "variables": {"user": USER}})
     if answer.get("errors"):
-        sys.exit(f"GitHub said no: {answer['errors']}")
+        raise RuntimeError(f"GitHub said no: {answer['errors']}")
     calendar = answer["data"]["user"]["contributionsCollection"]["contributionCalendar"]
     weeks = [[(date.fromisoformat(d["date"]), d["contributionCount"], d["contributionLevel"]) for d in w["contributionDays"]]
-             for w in calendar["weeks"]]
-    return calendar["totalContributions"], weeks[-WEEKS:]
+             for w in calendar["weeks"]][-WEEKS:]
+    if len(weeks) < WEEKS - 1:
+        raise RuntimeError(f"GitHub sent only {len(weeks)} weeks")
+    return calendar["totalContributions"], weeks
+
+
+def publish(token, pictures):
+    """Replaces everything on the live branch with these pictures, as one commit."""
+    tree = call(token, f"{REPO}/git/trees", {"tree": [{"path": n, "mode": "100644", "type": "blob", "content": s} for n, s in pictures.items()]})
+    commit = call(token, f"{REPO}/git/commits", {"message": "Activity picture", "tree": tree["sha"], "parents": [], "author": AUTHOR, "committer": AUTHOR})
+    call(token, f"{REPO}/git/refs/heads/live", {"sha": commit["sha"], "force": True}, "PATCH")
 
 
 def nice(number):
@@ -131,10 +159,34 @@ def draw(s, total, weeks):
     return "\n".join(out)
 
 
-if __name__ == "__main__":
-    folder = Path(sys.argv[1])
-    total, weeks = fetch(os.environ["GITHUB_TOKEN"])
+def main(where):
+    token = sign_in()
+    total, weeks = fetch(token)
+    pictures = {f"{s['name']}.svg": draw(s, total, weeks) for s in (WIDE, MIDDLE, NARROW)}
+    if where == "--publish":
+        publish(token, pictures)
+        return f"updated, {total} contributions"
+    folder = Path(where)
     folder.mkdir(parents=True, exist_ok=True)
-    for size in (WIDE, MIDDLE, NARROW):
-        (folder / f"{size['name']}.svg").write_text(draw(size, total, weeks), encoding="utf-8", newline="\n")
-    print(f"{total} contributions, {weeks[0][0][0]} to {weeks[-1][-1][0]}")
+    for name, text in pictures.items():
+        (folder / name).write_text(text, encoding="utf-8", newline="\n")
+    return f"drawn, {total} contributions"
+
+
+if __name__ == "__main__":
+    if len(sys.argv) != 2:
+        sys.exit(__doc__)
+    # With only one turn a month, a bad connection gets a few more tries.
+    for wait in (60, 600, 1800, 0) if sys.argv[1] == "--publish" else (0,):
+        try:
+            said, failed, again = main(sys.argv[1]), False, False
+        except Exception as e:  # There is no window to show it in, so it goes in the note.
+            said, failed, again = f"not updated: {e}", True, isinstance(e, OSError)
+        if not again or not wait:
+            break
+        time.sleep(wait)
+    if sys.argv[1] == "--publish":
+        Path(__file__).with_name("last-run.txt").write_text(f"{datetime.now():%d %b %Y %H:%M}: {said}\n", encoding="utf-8")
+    if sys.stdout:
+        print(said)
+    sys.exit(failed)
